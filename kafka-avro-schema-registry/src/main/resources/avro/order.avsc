@@ -1,0 +1,28 @@
+{
+    "namespace" : "com.example.kafka_avro_schema_registry.dto",
+    "type" : "record",
+    "name" : "OrderCreatedEvent",
+    "fields" : [
+        {
+            "name" : "orderId",
+            "type" : "string"
+        },
+        {
+            "name" : "productName",
+            "type" : "string"
+        },
+        {
+            "name" : "quantity",
+            "type" : "int"
+        },
+        {
+            "name" : "totalPrice",
+            "type" : "int"
+        },
+        {
+            "name" : "location",
+            "type" : "string",
+            "default" : ""
+        }
+    ]
+}
